@@ -2,6 +2,20 @@
   "name": "velocity-rush",
   "private": true,
   "version": "1.0.0",
+  "description": "A premium 3D arcade racing game that runs entirely in the browser.",
+  "author": "Mohd Kamran Khan (https://github.com/iamkammy)",
+  "keywords": [
+    "racing",
+    "game",
+    "three.js",
+    "react-three-fiber",
+    "webgl",
+    "react",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
